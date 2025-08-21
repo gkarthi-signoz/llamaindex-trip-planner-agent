@@ -49,5 +49,6 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 ## After using the application, you should be able to view traces in your SigNoz Cloud platform:
 
 ### Traces
-<img width="1112" height="104" alt="langchain-trace" src="https://github.com/user-attachments/assets/c5e05859-e09e-4ade-b0c7-ec45b691f89e" />
+
+<img width="1112" height="104" alt="langchain-trace" src="https://github.com/user-attachments/assets/953817ad-7940-4a60-9286-c39937d9e67e" />
 <img width="1443" height="760" alt="langchain-detailed-trace" src="https://github.com/user-attachments/assets/2ad1cc2c-67de-4f74-8558-8d2587158b55" />
